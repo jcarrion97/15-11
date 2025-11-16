@@ -1,0 +1,2 @@
+# 15-11
+https://www.udemy.com/course/django-crea-tu-primera-app-web-con-ia-chatgpt-pycharm-python-mysql/?borraElParametroGil=&fbclid=IwY2xjawOGILhleHRuA2FlbQIxMABicmlkETFoQnpuT2MxQ2ZYTEtLT2Rmc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MghjYWxsc2l0ZQEyAAEeD8neevmBLYiTC1XsXoXIpNLEM4sfgF68fgF6App_o1FJvYe3NWWR_wzi-l8_aem__l6_rFVlUUnENIrUTY1M1w&brid=qSarR7tDZ6O_UQTnkvYevQ&couponCode=25BBPMXINACTIVE
